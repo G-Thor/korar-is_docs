@@ -1,0 +1,103 @@
+---
+title: "Share markings"
+sidebarTitle: "Share markings"
+description: "An admin or moderator draws on a score for the whole choir or for one voice part."
+---
+
+**Who:** an admin or moderator, often the conductor.<br />
+**Starts at:** an open score.<br />
+**Ends with:** markings on every singer's score, or on one voice part's.
+
+## Draw for the choir
+
+<Steps>
+  <Step title="Tap the pencil">
+    Admins and moderators have one more control in the toolbar: **Teikna á** (Draw on). It starts at **Mínar merkingar** (My markings), which is private.
+  </Step>
+  <Step title="Choose who it is for">
+    Choose **Deila með: öllum kórnum** (Share with: whole choir) or one of the choir's voice parts.
+  </Step>
+  <Step title="Draw">
+    The first stroke creates the shared layer.
+  </Step>
+</Steps>
+
+<Warning>
+  Shared markings are visible to the choir as soon as they are saved. There is no draft and no publish step.
+</Warning>
+
+<Columns cols={3}>
+  <Frame caption="Starts private">
+    <img src="/images/user-flows/share-markings/phone-01-draw-on-mine.png" alt="Toolbar with Draw on set to My markings" />
+  </Frame>
+  <Frame caption="For the whole choir">
+    <img src="/images/user-flows/share-markings/phone-02-whole-choir.png" alt="A red breath mark shared with the whole choir" />
+  </Frame>
+  <Frame caption="For the altos">
+    <img src="/images/user-flows/share-markings/phone-03-altos.png" alt="A blue circle shared with the altos" />
+  </Frame>
+</Columns>
+
+## What singers see
+
+Every member can find every shared layer in the **Merkingar** (Markings) menu. The voice part decides which ones are on at first.
+
+| Singer | Whole choir's layer | Altos' layer |
+| --- | --- | --- |
+| Alto | On | On |
+| Soprano | On | Off |
+| No voice part set | On | Off |
+
+Singers can turn any layer on or off, and the device remembers their choice.
+
+<Columns cols={3}>
+  <Frame caption="An alto opens the score">
+    <img src="/images/user-flows/share-markings/phone-05-alto-reads.png" alt="An alto sees both shared markings on the score" />
+  </Frame>
+  <Frame caption="The alto's menu">
+    <img src="/images/user-flows/share-markings/phone-06-alto-menu.png" alt="The alto has both layers on" />
+  </Frame>
+  <Frame caption="The soprano's menu">
+    <img src="/images/user-flows/share-markings/phone-07-soprano-menu.png" alt="The soprano has the altos' layer off" />
+  </Frame>
+</Columns>
+
+## Change or delete a shared layer
+
+In the menu, the person who drew a layer has two more actions:
+
+- **Beina að…** (Aim at…) moves it to another voice part or to the whole choir. An audience they already share with is not in the list.
+- **Eyða** (Delete) removes it for everyone, after a confirmation.
+
+Admins can also delete layers that others drew, but they cannot draw on them.
+
+<Columns cols={3}>
+  <Frame caption="The owner's menu">
+    <img src="/images/user-flows/share-markings/phone-04-owner-menu.png" alt="Menu with Aim at and Delete under each layer" />
+  </Frame>
+  <Frame caption="Aim at another part">
+    <img src="/images/user-flows/share-markings/phone-09-aim-at.png" alt="List of voice parts with Alto selected" />
+  </Frame>
+  <Frame caption="Now for the tenors">
+    <img src="/images/user-flows/share-markings/phone-10-aimed.png" alt="The layer is now for the tenors" />
+  </Frame>
+</Columns>
+
+## When the score changes
+
+If the file is replaced, the app hides shared markings from singers until someone has checked them. The person who drew them and the choir's admins see a bar with two choices:
+
+- **Sýna kórnum áfram** (Keep showing the choir) puts them back on everyone's score.
+- **Eyða** (Delete) removes them.
+
+<Columns cols={3}>
+  <Frame caption="A singer: hidden">
+    <img src="/images/user-flows/share-markings/phone-12-stale-member.png" alt="A singer sees the score without the shared markings" />
+  </Frame>
+  <Frame caption="An admin: asked">
+    <img src="/images/user-flows/share-markings/phone-13-stale-admin.png" alt="An admin sees the markings with Keep showing the choir and Delete" />
+  </Frame>
+  <Frame caption="A singer: shown again">
+    <img src="/images/user-flows/share-markings/phone-14-shown-again.png" alt="The singer sees the shared markings again" />
+  </Frame>
+</Columns>

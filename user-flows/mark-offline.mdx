@@ -1,0 +1,43 @@
+---
+title: "Mark without a connection"
+sidebarTitle: "Mark offline"
+description: "Markings drawn offline stay on the device and are sent when the connection returns."
+---
+
+**Who:** a singer at a rehearsal with no signal.<br />
+**Starts at:** a score that is on the device.<br />
+**Ends with:** the markings saved to the singer's account.
+
+<Steps>
+  <Step title="Draw as usual">
+    The tools work the same way. The toolbar says **Vistað á tækinu · sent þegar tenging næst** (Saved on this device · sent when you're back online).
+  </Step>
+  <Step title="Get a connection back">
+    The app sends the markings by itself, and the toolbar says **Vistað** (Saved).
+  </Step>
+</Steps>
+
+<Columns cols={2}>
+  <Frame caption="No connection">
+    <img src="/images/user-flows/offline-markings/01-saved-on-device.png" alt="Toolbar saying the markings are saved on the device" />
+  </Frame>
+  <Frame caption="Connection back: sent">
+    <img src="/images/user-flows/offline-markings/02-sent.png" alt="Toolbar saying Vistað" />
+  </Frame>
+</Columns>
+
+## Sign out before the markings are sent
+
+The app tries to send them first. If it can't, it says:
+
+> Merkingar sem ekki náðist að senda verða sendar næst þegar þú skráir þig inn á þessu tæki.
+>
+> (Markings that couldn't be sent will be sent the next time you sign in on this device.)
+
+The singer is then signed out.
+
+## Good to know
+
+- If two devices change the same markings, the app merges them instead of letting one replace the other.
+- Unsent markings are removed from the device 30 days after the account was last used there.
+- If the singer has left the choir or the piece is gone, unsent markings are dropped, and the app says so.

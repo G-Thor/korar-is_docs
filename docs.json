@@ -17,6 +17,28 @@
           "index",
           "quickstart"
         ]
+      },
+      {
+        "group": "User flows",
+        "pages": [
+          "user-flows/overview",
+          {
+            "group": "Rehearse with music on your device",
+            "pages": [
+              "user-flows/next-rehearsal-music",
+              "user-flows/device-storage"
+            ]
+          },
+          {
+            "group": "Mark your score",
+            "pages": [
+              "user-flows/mark-a-score",
+              "user-flows/mark-offline",
+              "user-flows/changed-score",
+              "user-flows/share-markings"
+            ]
+          }
+        ]
       }
     ],
     "global": {

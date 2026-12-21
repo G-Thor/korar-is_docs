@@ -1,0 +1,51 @@
+---
+title: "User flows"
+sidebarTitle: "Overview"
+description: "What singers, conductors and admins do in Korar.is, step by step, with screenshots."
+---
+
+Each page in this section follows one person through one task: where they start, what they do, and what the app shows them on the way. The screenshots are from the Icelandic interface, and the English label follows in brackets.
+
+<Note>
+  The flows below are not released yet. They describe the app as it will be once score markings and offline music ship.
+</Note>
+
+## Rehearse with music on your device
+
+<Columns cols={2}>
+  <Card title="Music for the next rehearsal" icon="cloud-arrow-down" href="/user-flows/next-rehearsal-music">
+    A singer opens the installed app at home and has the music at rehearsal, with no connection.
+  </Card>
+  <Card title="Storage on the device" icon="hard-drive" href="/user-flows/device-storage">
+    A singer sees how much music is kept, stops learning tracks, or clears it all.
+  </Card>
+</Columns>
+
+## Mark your score
+
+<Columns cols={2}>
+  <Card title="Mark a score" icon="pencil" href="/user-flows/mark-a-score">
+    A singer draws, erases, hides and deletes private markings.
+  </Card>
+  <Card title="Mark without a connection" icon="wifi-slash" href="/user-flows/mark-offline">
+    A singer marks a score offline, and the markings are sent later.
+  </Card>
+  <Card title="When a score changes" icon="file-pen" href="/user-flows/changed-score">
+    The choir replaces a file, and the singer decides what happens to the markings on it.
+  </Card>
+  <Card title="Share markings" icon="users" href="/user-flows/share-markings">
+    An admin or moderator draws for the whole choir or one voice part.
+  </Card>
+</Columns>
+
+## Who can do what
+
+| Action | Member | Moderator | Admin |
+| --- | --- | --- | --- |
+| Draw private markings | Yes | Yes | Yes |
+| See another person's private markings | No | No | No |
+| See shared markings | Yes | Yes | Yes |
+| Share markings with the choir or a voice part | No | Yes | Yes |
+| Change who a shared layer is for | No | Their own | Their own |
+| Delete a shared layer | No | Their own | Any |
+| Keep showing a shared layer after the score changes | No | Their own | Any |

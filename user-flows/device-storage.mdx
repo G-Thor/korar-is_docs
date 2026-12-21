@@ -1,0 +1,57 @@
+---
+title: "Storage on the device"
+sidebarTitle: "Device storage"
+description: "See how much music is kept on the device, stop learning tracks from being fetched, or clear everything."
+---
+
+**Who:** a singer who wants to save space or mobile data.<br />
+**Starts at:** the user menu.<br />
+**Ends with:** less music on the device, or none.
+
+<Steps>
+  <Step title="Open account settings">
+    In the user menu, tap **Stillingar aðgangs** (Account settings) and scroll to **Geymsla á tækinu** (Storage on this device). The section shows how much room scores and learning tracks take.
+  </Step>
+  <Step title="Choose whether tracks are fetched">
+    Clear **Sækja æfingarskrár fyrir næstu æfingu** (Fetch learning tracks for the next rehearsal) to fetch scores only. The choice is saved at once.
+  </Step>
+  <Step title="Clear the music">
+    Tap **Hreinsa** (Clear) and confirm. The size goes to 0 MB.
+  </Step>
+</Steps>
+
+<Columns cols={3}>
+  <Frame caption="User menu">
+    <img src="/images/user-flows/storage/01-user-menu.png" alt="User menu with Stillingar aðgangs first" />
+  </Frame>
+  <Frame caption="Storage on this device">
+    <img src="/images/user-flows/storage/02-storage-section.png" alt="Storage section with a size, a checkbox and a Clear button" />
+  </Frame>
+  <Frame caption="After Clear">
+    <img src="/images/user-flows/storage/04-cleared.png" alt="Storage section showing 0 MB" />
+  </Frame>
+</Columns>
+
+The confirmation says:
+
+> Nótur og æfingarskrár verða sóttar aftur þegar þú opnar þær. Hreinsa?
+>
+> (Scores and learning tracks will be fetched again when you open them. Clear?)
+
+## After clearing
+
+The app does not fetch the same rehearsal again, so the line on the rehearsal card is gone. Fetching starts again with the rehearsal after it. Scores the singer opens are kept as usual.
+
+<Columns cols={2}>
+  <Frame caption="Home after Clear">
+    <img src="/images/user-flows/storage/05-home-after-clear.png" alt="Rehearsal card with no line about kept music" />
+  </Frame>
+  <Frame caption="The same card in a browser tab">
+    <img src="/images/user-flows/storage/06-browser-tab.png" alt="Rehearsal card in a browser tab, with no line about kept music" />
+  </Frame>
+</Columns>
+
+## Good to know
+
+- Clearing does not delete markings that are waiting to be sent.
+- In a browser tab, the section appears once there is music on the device. The checkbox appears once the installed app has been used on the same device.

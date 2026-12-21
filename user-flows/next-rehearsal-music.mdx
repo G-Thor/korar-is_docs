@@ -1,0 +1,75 @@
+---
+title: "Music for the next rehearsal"
+sidebarTitle: "Next rehearsal's music"
+description: "The installed app fetches the next rehearsal's scores and learning tracks, so they open without a connection."
+---
+
+**Who:** a singer with Korar.is installed on their phone or tablet.<br />
+**Starts at:** **Heima** (Home), with a connection.<br />
+**Ends with:** the rehearsal's scores open, and their learning track plays, with no connection.
+
+## At home
+
+<Steps>
+  <Step title="Open the app">
+    The singer does nothing else. The app finds the next rehearsal and starts to fetch its programme in the background.
+  </Step>
+  <Step title="Check the rehearsal card">
+    When the singer opens **Næsta æfing** (Next rehearsal), a line under the programme counts the scores as they arrive.
+  </Step>
+  <Step title="See that it is ready">
+    The line changes to **Geymt á tækinu** (Kept on this device), with the number of pieces and their size.
+  </Step>
+</Steps>
+
+<Columns cols={3}>
+  <Frame caption="Home">
+    <img src="/images/user-flows/kept-music/01-home.png" alt="Home on a phone with the next rehearsal card closed" />
+  </Frame>
+  <Frame caption="Fetching: 1 of 3 pieces">
+    <img src="/images/user-flows/kept-music/02-fetching.png" alt="Rehearsal card with the line Sæki fyrir æfinguna, 1 af 3" />
+  </Frame>
+  <Frame caption="Kept: 3 of 3 pieces">
+    <img src="/images/user-flows/kept-music/03-kept.png" alt="Rehearsal card with the line Geymt á tækinu, 3 af 3 verkum, 1 MB" />
+  </Frame>
+</Columns>
+
+For each piece, the app keeps:
+
+- the score
+- the learning track for the singer's own voice part
+- the track with all the parts
+
+## At rehearsal, with no connection
+
+<Steps>
+  <Step title="Open the app">
+    Home shows when it was last updated, and a bar says there is no connection.
+  </Step>
+  <Step title="Open a piece from the programme">
+    The score opens, even if the singer never opened it on this device before. A tap on the middle of the page shows the controls.
+  </Step>
+  <Step title="Play a learning track">
+    The singer's own part is selected. A part that is not on the device has a dashed outline and cannot be played.
+  </Step>
+</Steps>
+
+<Columns cols={3}>
+  <Frame caption="Home, offline">
+    <img src="/images/user-flows/kept-music/04-offline-home.png" alt="Home with no connection, showing when it was last updated" />
+  </Frame>
+  <Frame caption="The score opens full screen">
+    <img src="/images/user-flows/kept-music/05-offline-score.png" alt="A score filling the phone screen" />
+  </Frame>
+  <Frame caption="Soprano is not on this device">
+    <img src="/images/user-flows/kept-music/07-offline-tracks.png" alt="Learning tracks with the soprano chip dashed" />
+  </Frame>
+</Columns>
+
+## Good to know
+
+- Only the installed app fetches music ahead. An ordinary browser tab does not.
+- The app fetches for one rehearsal: the next one on Home.
+- Music for that rehearsal is never removed to make room for something else. When space runs out, the music opened longest ago goes first.
+- If the rehearsal does not fit, the card says **Ekki pláss á tækinu fyrir alla æfinguna** (Not enough room on this device for the whole rehearsal).
+- The app keeps up to 500 MB or 200 files, and skips learning tracks over 40 MB.
