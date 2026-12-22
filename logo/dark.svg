@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 300" role="img" aria-label="Kórar.is">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" role="img" aria-label="Kórar.is">
+  <rect width="300" height="300" rx="60" fill="#14110F"/>
   <g transform="translate(-14.325 -2.228) scale(1.008)">
     <g stroke="#FAF7F0" stroke-width="2" opacity="0.3" stroke-linecap="round">
       <line x1="92" y1="117" x2="234" y2="117"/><line x1="92" y1="139" x2="234" y2="139"/><line x1="92" y1="161" x2="234" y2="161"/><line x1="92" y1="183" x2="234" y2="183"/><line x1="92" y1="205" x2="234" y2="205"/>
@@ -8,5 +9,5 @@
     </g>
     <ellipse cx="130" cy="104.5" rx="16" ry="10.7" fill="#FAF7F0" transform="rotate(-20 130 104.5)"/><ellipse cx="130" cy="139" rx="16" ry="10.7" fill="#FAF7F0" transform="rotate(-20 130 139)"/><ellipse cx="131" cy="161" rx="16" ry="10.7" fill="#E2552B" transform="rotate(-20 131 161)"/><ellipse cx="131" cy="183" rx="16" ry="10.7" fill="#FAF7F0" transform="rotate(-20 131 183)"/>
   </g>
-  <text x="270" y="215" font-family="Cormorant, Georgia, 'Times New Roman', serif" font-size="190" font-weight="600" fill="#FAF7F0">Kórar<tspan fill="#E2552B">.</tspan>is</text>
+  <text x="345" y="218" font-family="Cormorant, Georgia, 'Times New Roman', serif" font-size="200" font-weight="600" fill="#FAF7F0">Kórar<tspan fill="#E2552B">.</tspan>is</text>
 </svg>
