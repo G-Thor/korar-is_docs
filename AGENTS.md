@@ -51,3 +51,14 @@ Link to related pages where the reader needs them, not in a list at the end.
 | forum | Spjall, a choir's own threads |
 | open discussions | Umræður, the site-wide threads |
 | public choir, hidden choir | the two visibility settings |
+
+## Icelandic pages
+
+The Icelandic guide is in `is/`, with the same file names as the English pages. Change both languages in the same commit.
+
+- Keep the same headings, steps, tables and lists in the same order in both languages.
+- Links go to `/is/...`. Images are shared.
+- Write labels from the app in bold, in Icelandic only, exactly as in the locale file. Never inflect a label: write "undir **Hópar**", not an inflected form.
+- Second person singular, imperative: "Veldu", "Opnaðu". Avoid wording that assumes the reader's gender.
+- The top three lines are **Fyrir hverja:**, **Hvar:** and **Útkoma:**. "Good to know" is "Gott að vita".
+- Use admin (never stjórnandi, which means conductor), félagi, ritstjóri, æfingarskrá, nótur, verk, lagalisti, nótnasafn, spjall (a choir's own) and umræður (site-wide). A public choir or event is opinn, not opinber.

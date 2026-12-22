@@ -1,0 +1,76 @@
+---
+title: "Tónlistin fyrir næstu æfingu"
+sidebarTitle: "Fyrir næstu æfingu"
+description: "Appið sækir nótur og æfingarskrár fyrir næstu æfingu svo að þær opnist án nettengingar."
+---
+
+**Fyrir hverja:** alla félaga sem hafa Kórar.is á heimaskjánum í síma eða spjaldtölvu.<br />
+**Hvar:** á **Heima**, með nettengingu.<br />
+**Útkoma:** nótur æfingarinnar og æfingarskrárnar þínar eru til taks án nettengingar.
+
+## Heima hjá þér
+
+<Steps>
+  <Step title="Opnaðu appið">
+    Meira þarftu ekki að gera. Appið finnur næstu æfingu og byrjar að sækja efnisskrána í bakgrunni.
+  </Step>
+  <Step title="Skoðaðu spjald æfingarinnar">
+    Opnaðu **Næsta æfing**. Lína undir efnisskránni telur nóturnar jafnóðum og þær berast.
+  </Step>
+  <Step title="Gakktu úr skugga um að allt sé tilbúið">
+    Línan breytist í **Geymt á tækinu**, ásamt fjölda verka og stærð þeirra. Hún telur aðeins nótur. Síðustu æfingarskrárnar geta enn verið á leiðinni og stærðin eykst þangað til þær eru komnar.
+  </Step>
+</Steps>
+
+<Columns cols={3}>
+  <Frame caption="Heima">
+    <img src="/images/user-flows/kept-music/01-home.png" alt="Heima í síma, spjald næstu æfingar er lokað" />
+  </Frame>
+  <Frame caption="Verið að sækja: 1 af 3 verkum">
+    <img src="/images/user-flows/kept-music/02-fetching.png" alt="Spjald æfingarinnar með línunni Sæki fyrir æfinguna, 1 af 3" />
+  </Frame>
+  <Frame caption="Geymt: 3 af 3 verkum">
+    <img src="/images/user-flows/kept-music/03-kept.png" alt="Spjald æfingarinnar með línunni Geymt á tækinu, 3 af 3 verkum, 1 MB" />
+  </Frame>
+</Columns>
+
+Fyrir hvert verk geymir appið:
+
+- nóturnar
+- æfingarskrána fyrir þína rödd
+- æfingarskrána með öllum röddum
+
+## Á æfingu, án nettengingar
+
+<Steps>
+  <Step title="Opnaðu appið">
+    Á **Heima** stendur hvenær síðan var síðast uppfærð og borði segir að ekkert netsamband sé.
+  </Step>
+  <Step title="Opnaðu verk úr efnisskránni">
+    Nóturnar opnast, jafnvel þótt þú hafir aldrei opnað þær áður á þessu tæki. Ýttu á miðja síðuna til að sjá stjórntækin.
+  </Step>
+  <Step title="Spilaðu æfingarskrá">
+    Þín eigin rödd er þegar valin. Rödd sem er ekki á tækinu er með brotinni útlínu og ekki er hægt að spila hana.
+  </Step>
+</Steps>
+
+<Columns cols={3}>
+  <Frame caption="Heima án nettengingar">
+    <img src="/images/user-flows/kept-music/04-offline-home.png" alt="Heima án nettengingar, með upplýsingum um hvenær síðan var síðast uppfærð" />
+  </Frame>
+  <Frame caption="Nóturnar fylla skjáinn">
+    <img src="/images/user-flows/kept-music/05-offline-score.png" alt="Nótur sem fylla símaskjáinn" />
+  </Frame>
+  <Frame caption="Sópran er ekki á þessu tæki">
+    <img src="/images/user-flows/kept-music/07-offline-tracks.png" alt="Æfingarskrár, hnappurinn fyrir sópran er með brotinni útlínu" />
+  </Frame>
+</Columns>
+
+## Gott að vita
+
+- Aðeins appið sækir tónlist fyrir fram. Venjulegur vafraflipi gerir það ekki.
+- Ef kveikt er á gagnasparnaði í vafranum er ekkert sótt fyrir fram.
+- Appið sækir aðeins fyrir eina æfingu: þá næstu á **Heima**.
+- Tónlist fyrir þá æfingu er aldrei fjarlægð til að rýma fyrir öðru. Þegar plássið þrýtur víkur fyrst sú tónlist sem lengst er síðan þú opnaðir.
+- Ef æfingin kemst ekki fyrir stendur **Ekki pláss á tækinu fyrir alla æfinguna** á spjaldinu.
+- Appið geymir allt að 500 MB eða 200 skrár og sleppir æfingarskrám sem eru stærri en 40 MB.

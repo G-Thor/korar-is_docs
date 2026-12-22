@@ -10,95 +10,203 @@
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "groups": [
+    "languages": [
       {
-        "group": "Get started",
-        "pages": [
-          "index",
-          "get-started/singers",
-          "get-started/choir-admins",
-          "get-started/find-your-way",
-          "get-started/install-and-offline"
-        ]
-      },
-      {
-        "group": "Your account",
-        "pages": [
-          "account/sign-in",
-          "account/settings",
-          "account/delete"
-        ]
-      },
-      {
-        "group": "Find and join a choir",
-        "pages": [
-          "choirs/find",
-          "choirs/join-or-leave"
-        ]
-      },
-      {
-        "group": "Calendar and events",
-        "pages": [
-          "calendar/your-calendar",
-          "calendar/answer-events",
-          "calendar/add-to-your-calendar",
-          "calendar/create-events",
-          "calendar/event-music",
-          "calendar/attendance",
-          "calendar/public-events"
-        ]
-      },
-      {
-        "group": "Music",
-        "pages": [
-          "music/open-a-score",
-          "music/listen",
-          "music/next-rehearsal",
-          "music/device-storage",
+        "language": "en",
+        "default": true,
+        "groups": [
           {
-            "group": "Mark your score",
+            "group": "Get started",
             "pages": [
-              "music/mark-a-score",
-              "music/mark-offline",
-              "music/changed-score",
-              "music/share-markings"
+              "index",
+              "get-started/singers",
+              "get-started/choir-admins",
+              "get-started/find-your-way",
+              "get-started/install-and-offline"
             ]
           },
-          "music/setlists",
-          "music/add-scores",
-          "music/manage-audio",
-          "music/build-setlists",
-          "music/google-drive"
+          {
+            "group": "Your account",
+            "pages": [
+              "account/sign-in",
+              "account/settings",
+              "account/delete"
+            ]
+          },
+          {
+            "group": "Find and join a choir",
+            "pages": [
+              "choirs/find",
+              "choirs/join-or-leave"
+            ]
+          },
+          {
+            "group": "Calendar and events",
+            "pages": [
+              "calendar/your-calendar",
+              "calendar/answer-events",
+              "calendar/add-to-your-calendar",
+              "calendar/create-events",
+              "calendar/event-music",
+              "calendar/attendance",
+              "calendar/public-events"
+            ]
+          },
+          {
+            "group": "Music",
+            "pages": [
+              "music/open-a-score",
+              "music/listen",
+              "music/next-rehearsal",
+              "music/device-storage",
+              {
+                "group": "Mark your score",
+                "pages": [
+                  "music/mark-a-score",
+                  "music/mark-offline",
+                  "music/changed-score",
+                  "music/share-markings"
+                ]
+              },
+              "music/setlists",
+              "music/add-scores",
+              "music/manage-audio",
+              "music/build-setlists",
+              "music/google-drive"
+            ]
+          },
+          {
+            "group": "Talk and share",
+            "pages": [
+              "community/forum",
+              "community/polls",
+              "community/open-discussions",
+              "community/announcements",
+              "community/photos"
+            ]
+          },
+          {
+            "group": "Run your choir",
+            "pages": [
+              "run-your-choir/register-or-claim",
+              "run-your-choir/settings",
+              "run-your-choir/invitations",
+              "run-your-choir/members-and-roles",
+              "run-your-choir/voice-parts-and-groups"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "reference/features",
+              "reference/roles",
+              "reference/limits",
+              "reference/troubleshooting",
+              "reference/labels"
+            ]
+          }
         ]
       },
       {
-        "group": "Talk and share",
-        "pages": [
-          "community/forum",
-          "community/polls",
-          "community/open-discussions",
-          "community/announcements",
-          "community/photos"
-        ]
-      },
-      {
-        "group": "Run your choir",
-        "pages": [
-          "run-your-choir/register-or-claim",
-          "run-your-choir/settings",
-          "run-your-choir/invitations",
-          "run-your-choir/members-and-roles",
-          "run-your-choir/voice-parts-and-groups"
-        ]
-      },
-      {
-        "group": "Reference",
-        "pages": [
-          "reference/features",
-          "reference/roles",
-          "reference/limits",
-          "reference/troubleshooting",
-          "reference/labels"
+        "language": "is",
+        "navbar": {
+          "primary": {
+            "type": "button",
+            "label": "Opna Kórar.is",
+            "href": "https://korar.is"
+          }
+        },
+        "groups": [
+          {
+            "group": "Fyrstu skrefin",
+            "pages": [
+              "is/index",
+              "is/get-started/singers",
+              "is/get-started/choir-admins",
+              "is/get-started/find-your-way",
+              "is/get-started/install-and-offline"
+            ]
+          },
+          {
+            "group": "Aðgangurinn þinn",
+            "pages": [
+              "is/account/sign-in",
+              "is/account/settings",
+              "is/account/delete"
+            ]
+          },
+          {
+            "group": "Finna kór og ganga í hann",
+            "pages": [
+              "is/choirs/find",
+              "is/choirs/join-or-leave"
+            ]
+          },
+          {
+            "group": "Dagatal og viðburðir",
+            "pages": [
+              "is/calendar/your-calendar",
+              "is/calendar/answer-events",
+              "is/calendar/add-to-your-calendar",
+              "is/calendar/create-events",
+              "is/calendar/event-music",
+              "is/calendar/attendance",
+              "is/calendar/public-events"
+            ]
+          },
+          {
+            "group": "Tónlist",
+            "pages": [
+              "is/music/open-a-score",
+              "is/music/listen",
+              "is/music/next-rehearsal",
+              "is/music/device-storage",
+              {
+                "group": "Merkja í nótur",
+                "pages": [
+                  "is/music/mark-a-score",
+                  "is/music/mark-offline",
+                  "is/music/changed-score",
+                  "is/music/share-markings"
+                ]
+              },
+              "is/music/setlists",
+              "is/music/add-scores",
+              "is/music/manage-audio",
+              "is/music/build-setlists",
+              "is/music/google-drive"
+            ]
+          },
+          {
+            "group": "Spjalla og deila",
+            "pages": [
+              "is/community/forum",
+              "is/community/polls",
+              "is/community/open-discussions",
+              "is/community/announcements",
+              "is/community/photos"
+            ]
+          },
+          {
+            "group": "Reka kórinn",
+            "pages": [
+              "is/run-your-choir/register-or-claim",
+              "is/run-your-choir/settings",
+              "is/run-your-choir/invitations",
+              "is/run-your-choir/members-and-roles",
+              "is/run-your-choir/voice-parts-and-groups"
+            ]
+          },
+          {
+            "group": "Uppflettiefni",
+            "pages": [
+              "is/reference/features",
+              "is/reference/roles",
+              "is/reference/limits",
+              "is/reference/troubleshooting",
+              "is/reference/labels"
+            ]
+          }
         ]
       }
     ]
