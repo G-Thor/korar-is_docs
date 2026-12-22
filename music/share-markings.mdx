@@ -6,7 +6,7 @@ description: "An admin or moderator draws on a score for the whole choir or for 
 
 **Who:** an admin or moderator, often the conductor.<br />
 **Starts at:** an open score.<br />
-**Ends with:** markings on every singer's score, or on one voice part's.
+**Ends with:** markings on every member's score, or on one voice part's.
 
 ## Draw for the choir
 
@@ -38,17 +38,17 @@ description: "An admin or moderator draws on a score for the whole choir or for 
   </Frame>
 </Columns>
 
-## What singers see
+## What members see
 
 Every member can find every shared layer in the **Merkingar** (Markings) menu. The voice part decides which ones are on at first.
 
-| Singer | Whole choir's layer | Altos' layer |
+| Member | Whole choir's layer | Altos' layer |
 | --- | --- | --- |
 | Alto | On | On |
 | Soprano | On | Off |
 | No voice part set | On | Off |
 
-Singers can turn any layer on or off, and the device remembers their choice.
+Members can turn any layer on or off, and the device remembers their choice.
 
 <Columns cols={3}>
   <Frame caption="An alto opens the score">
@@ -85,19 +85,19 @@ Admins can also delete layers that others drew, but they cannot draw on them.
 
 ## When the score changes
 
-If the file is replaced, the app hides shared markings from singers until someone has checked them. The person who drew them and the choir's admins see a bar with two choices:
+If the file is replaced, the app hides shared markings from other members until someone has checked them. The person who drew them and the choir's admins see a bar with two choices:
 
 - **Sýna kórnum áfram** (Keep showing the choir) puts them back on everyone's score.
 - **Eyða** (Delete) removes them.
 
 <Columns cols={3}>
-  <Frame caption="A singer: hidden">
+  <Frame caption="A member: hidden">
     <img src="/images/user-flows/share-markings/phone-12-stale-member.png" alt="A singer sees the score without the shared markings" />
   </Frame>
   <Frame caption="An admin: asked">
     <img src="/images/user-flows/share-markings/phone-13-stale-admin.png" alt="An admin sees the markings with Keep showing the choir and Delete" />
   </Frame>
-  <Frame caption="A singer: shown again">
+  <Frame caption="A member: shown again">
     <img src="/images/user-flows/share-markings/phone-14-shown-again.png" alt="The singer sees the shared markings again" />
   </Frame>
 </Columns>
