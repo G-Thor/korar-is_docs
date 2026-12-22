@@ -62,3 +62,85 @@ The Icelandic guide is in `is/`, with the same file names as the English pages. 
 - Second person singular, imperative: "Veldu", "Opnaðu". Avoid wording that assumes the reader's gender.
 - The top three lines are **Fyrir hverja:**, **Hvar:** and **Útkoma:**. "Good to know" is "Gott að vita".
 - Use admin (never stjórnandi, which means conductor), félagi, ritstjóri, æfingarskrá, nótur, verk, lagalisti, nótnasafn, spjall (a choir's own) and umræður (site-wide). A public choir or event is opinn, not opinber.
+- A tab is "undir flipanum **X**", not "í" or "á".
+- The brand is **Kórar.is**, never inflected and never "Korar.is".
+- Section links use the Icelandic heading: `#gott-að-vita`.
+
+### Terms
+
+| English | Icelandic |
+| --- | --- |
+| admin / admins | admin (same in all forms; "admin kórsins"). NEVER stjórnandi (it means conductor) |
+| moderator | ritstjóri |
+| member | félagi |
+| conductor | kórstjóri |
+| choir page | síða kórsins |
+| visitor | gestur |
+| Home (page) | **Heima**; "á Heima" |
+| tab | flipi |
+| card (Home, event) | spjald |
+| strip, bar at bottom | borði |
+| menu | valmynd |
+| user menu | notendavalmynd |
+| toolbar | tækjastika |
+| window/dialog | gluggi |
+| account | aðgangur |
+| sign in / out / up | skrá sig inn / skrá sig út / nýskrá sig |
+| username, password | notendanafn, lykilorð |
+| first name | eiginnafn (never fornafn) |
+| user guide | leiðbeiningar |
+| directory | kóraskrá |
+| public choir / event | opinn kór / viðburður (not opinber) |
+| hidden choir | falinn kór |
+| unclaimed page; to claim | óyfirtekin síða; taka yfir |
+| application; apply | umsókn; sækja um aðild |
+| invite link; invitation | boðshlekkur; boð |
+| voice part | rödd |
+| set of voice parts | raddskipan |
+| group | hópur |
+| leave (absence) | leyfi |
+| event / rehearsal / concert | viðburður / æfing / tónleikar |
+| series (repeated events) | röð |
+| answer (RSVP) | svar; svara |
+| attendance | mæting |
+| roll call | mætingarlisti |
+| calendar feed/subscribe | gerast áskrifandi að dagatalinu / áskrift |
+| score, sheet music | nótur |
+| piece | verk (never lag) |
+| library (the choir's) | nótnasafn |
+| learning track | æfingarskrá (pl. æfingarskrár). Never "lag" |
+| recording | upptaka |
+| audio file | hljóðskrá |
+| full mix | the label **Allar raddir** |
+| setlist | lagalisti |
+| category | flokkur |
+| programme | efnisskrá |
+| markings | merkingar |
+| shared layer | sameiginlegar merkingar |
+| eraser, pencil | strokleður, blýantur |
+| forum (own choir) | spjall |
+| open discussions (site-wide) | umræður |
+| thread / reply / post | þráður / svar / færsla |
+| poll / vote | könnun / svara, greiða atkvæði |
+| announcement; pinned | tilkynning; fest |
+| album / photo / cover | albúm / mynd / forsíðumynd |
+| device | tæki |
+| the installed app | appið (Kórar.is á heimaskjánum) |
+| the app (= the website in general) | Kórar.is |
+| offline, no connection | án nettengingar |
+| browser | vafri |
+| copy (kept on device) | eintak |
+| Google Drive folder | Drive-mappa, mappa í Google Drive |
+| sync | samstilla |
+| limit | hámark |
+| upload / download | hlaða upp / sækja |
+| export | flytja út |
+| delete / revoke / undo | eyða / afturkalla / afturkalla |
+| public album | opinbert albúm (the website says **Gera opinbert**) |
+| audio bar | hljóðstika |
+| controls (score viewer) | stjórntæki |
+| checkbox | gátreitur |
+| form | eyðublað (not form) |
+| PDF file | PDF-skjal |
+| upcoming, ahead | fram undan (two words, except in the label **Tónleikar framundan**) |
+| who (several people) | hverjir |
