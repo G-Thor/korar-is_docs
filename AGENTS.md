@@ -28,6 +28,7 @@ Link to related pages where the reader needs them, not in a list at the end.
 
 ## Style
 
+- Use "select" for buttons and links by name. Use "tap", "press" or "swipe" only for gestures on a touch screen and for keys.
 - Second person, active voice, one idea per sentence. Simple words. No marketing language, no em dashes, no emoji.
 - Sentence case for titles and headings.
 - Labels from the app: Icelandic in bold first, English in brackets. For example **Næsta æfing** (Next rehearsal). Copy both exactly from the locale files. After the first use on a page, use the Icelandic label alone.

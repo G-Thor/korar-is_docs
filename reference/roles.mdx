@@ -1,40 +1,77 @@
 ---
-title: "User flows"
-sidebarTitle: "Overview"
-description: "What singers, conductors and admins do in Korar.is, step by step, with screenshots."
+title: "Roles and who sees what"
+sidebarTitle: "Roles and access"
+description: "What visitors, signed-in users, members, moderators and admins can see and do, area by area."
+keywords: ["Admin", "Ritstjóri", "Félagi", "roles", "permissions", "privacy", "who can see"]
 ---
 
-Each page in this section follows one person through one task: where they start, what they do, and what the app shows them on the way. The screenshots are from the Icelandic interface, and the English label follows in brackets.
+What you can see and do on Kórar.is depends on whether you have an account and on your role in each choir. This page lists it area by area.
 
-## Rehearse with music on your device
+| Role | Who it is |
+| --- | --- |
+| Visitor | Anyone without an account, or not signed in |
+| Signed-in | Someone with an account who is not in the choir |
+| **Félagi** (Member) | A member of the choir |
+| **Ritstjóri** (Moderator) | A member who also looks after events, music, announcements, photos and the forum |
+| **Admin** (Admin) | A member with full control of the choir |
 
-<Columns cols={2}>
-  <Card title="Music for the next rehearsal" icon="cloud-arrow-down" href="/user-flows/next-rehearsal-music">
-    A singer opens the installed app at home and has the music at rehearsal, with no connection.
-  </Card>
-  <Card title="Storage on the device" icon="hard-drive" href="/user-flows/device-storage">
-    A singer sees how much music is kept, stops learning tracks, or clears it all.
-  </Card>
-</Columns>
+Roles belong to one choir. You can be an admin in one and a member in another. See [Members and roles](/run-your-choir/members-and-roles) for how to change them.
 
-## Mark your score
+In the tables, "own" means what the person made or added.
 
-<Columns cols={2}>
-  <Card title="Mark a score" icon="pencil" href="/user-flows/mark-a-score">
-    A singer draws, erases, hides and deletes private markings.
-  </Card>
-  <Card title="Mark without a connection" icon="wifi-slash" href="/user-flows/mark-offline">
-    A singer marks a score offline, and the markings are sent later.
-  </Card>
-  <Card title="When a score changes" icon="file-pen" href="/user-flows/changed-score">
-    The choir replaces a file, and the singer decides what happens to the markings on it.
-  </Card>
-  <Card title="Share markings" icon="users" href="/user-flows/share-markings">
-    An admin or moderator draws for the whole choir or one voice part.
-  </Card>
-</Columns>
+## The choir's page
 
-## Who can do what
+| Action | Visitor | Signed-in | Member | Moderator | Admin |
+| --- | --- | --- | --- | --- | --- |
+| See a public choir's page | Yes | Yes | Yes | Yes | Yes |
+| See a hidden choir's page | No | No | Yes | Yes | Yes |
+| Apply to join a public choir | No | Yes | - | - | - |
+| Join with an invite link | No | Yes | - | - | - |
+| Claim an unclaimed page, or report a claimed one | No | Yes | - | - | - |
+| Leave the choir | - | - | Yes | Yes | Yes, unless they are the only admin |
+| Change the cover image | No | No | No | Yes | Yes |
+| Change settings, web address and visibility | No | No | No | No | Yes |
+| Delete the choir | No | No | No | No | Yes |
+
+## Members
+
+| Action | Visitor | Signed-in | Member | Moderator | Admin |
+| --- | --- | --- | --- | --- | --- |
+| See the member list and groups | No | No | Yes | Yes | Yes |
+| Choose their own voice part | No | No | Yes | Yes | Yes |
+| Record their own leave | No | No | Yes | Yes | Yes |
+| See and record other members' leave | No | No | No | Yes | Yes |
+| Create the choir's invite link | No | No | No | No | Yes |
+| Change roles | No | No | No | No | Yes |
+| Create and change groups | No | No | No | No | Yes |
+
+## Calendar and events
+
+| Action | Visitor | Signed-in | Member | Moderator | Admin |
+| --- | --- | --- | --- | --- | --- |
+| See public events of a public choir | Yes | Yes | Yes | Yes | Yes |
+| See members-only events | No | No | Yes | Yes | Yes |
+| See an event for chosen members | No | No | If chosen | Yes | Yes |
+| Answer an event | No | No | If it is for them | If it is for them | If it is for them |
+| See each member's answer | No | No | No | Yes | Yes |
+| Correct who came, see the season's attendance | No | No | No | Yes | Yes |
+| Create, edit and delete events | No | No | No | Yes | Yes |
+| Decide on concerts found on Tix.is | No | No | No | Yes | Yes |
+
+## Music
+
+| Action | Visitor | Signed-in | Member | Moderator | Admin |
+| --- | --- | --- | --- | --- | --- |
+| Open and download scores and audio | No | No | Yes | Yes | Yes |
+| Read and export setlists | No | No | Yes | Yes | Yes |
+| Upload a score | No | No | Yes | Yes | Yes |
+| Edit a piece's details | No | No | Own | Yes | Yes |
+| Delete a piece | No | No | No | Yes | Yes |
+| Add and delete learning tracks and recordings | No | No | No | Yes | Yes |
+| Build setlists and categories | No | No | No | Yes | Yes |
+| Link Google Drive and sort its tracks | No | No | No | No | Yes |
+
+## Markings on scores
 
 | Action | Member | Moderator | Admin |
 | --- | --- | --- | --- |
@@ -42,6 +79,45 @@ Each page in this section follows one person through one task: where they start,
 | See another person's private markings | No | No | No |
 | See shared markings | Yes | Yes | Yes |
 | Share markings with the choir or a voice part | No | Yes | Yes |
-| Change who a shared layer is for | No | Their own | Their own |
-| Delete a shared layer | No | Their own | Any |
-| Keep showing a shared layer after the score changes | No | Their own | Any |
+| Change who a shared layer is for | No | Own | Own |
+| Delete a shared layer | No | Own | Any |
+| Keep showing a shared layer after the score changes | No | Own | Any |
+
+## Forum, polls and announcements
+
+| Action | Visitor | Signed-in | Member | Moderator | Admin |
+| --- | --- | --- | --- | --- | --- |
+| Read and write in the choir's forum | No | No | Yes | Yes | Yes |
+| Edit or delete in the choir's forum | No | No | Own | Any | Any |
+| Create a poll and vote | No | No | Yes | Yes | Yes |
+| Close or change a poll | No | No | Own | Any | Any |
+| Send a poll reminder | No | No | No | Yes | Yes |
+| Read announcements | No | No | Yes | Yes | Yes |
+| Post, edit, pin, share and delete announcements | No | No | No | Yes | Yes |
+| Read open discussions | Yes | Yes | Yes | Yes | Yes |
+| Write in open discussions | No | Yes | Yes | Yes | Yes |
+
+A role in a choir gives no extra rights in the open discussions.
+
+## Photos
+
+| Action | Visitor | Signed-in | Member | Moderator | Admin |
+| --- | --- | --- | --- | --- | --- |
+| See and download public albums | Yes | Yes | Yes | Yes | Yes |
+| See members-only albums | No | No | Yes | Yes | Yes |
+| Create an album, add photos to any album | No | No | Yes | Yes | Yes |
+| Edit an album | No | No | Own | Any | Any |
+| Delete an album | No | No | Own, if all its photos are their own | Any | Any |
+| Edit, move or delete a photo | No | No | Own | Any | Any |
+| Make an album public | No | No | No | Yes | Yes |
+
+## What stays private
+
+- **Your email address** is not shown to other members.
+- **Your private markings** are seen by you alone.
+- **Your votes** in an anonymous poll are not shown to anyone, not even admins.
+- **Your leave** is seen by you and the choir's admins and moderators.
+- **Your real name** is not shown in the open discussions. Your username is.
+- **The choir's contact email** is seen by the choir's admins, and by Kórar.is.
+
+A suspended member sees only what a visitor sees.
