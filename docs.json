@@ -1,95 +1,152 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Kórar.is",
+  "description": "The user guide for Kórar.is, the choir platform for Iceland.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#C2410C",
+    "light": "#F2773F",
+    "dark": "#9A330A"
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "pages": [
+    "groups": [
       {
-        "group": "Getting Started",
+        "group": "Get started",
         "pages": [
           "index",
-          "quickstart"
+          "get-started/singers",
+          "get-started/choir-admins",
+          "get-started/find-your-way",
+          "get-started/install-and-offline"
         ]
       },
       {
-        "group": "User flows",
+        "group": "Your account",
         "pages": [
-          "user-flows/overview",
-          {
-            "group": "Rehearse with music on your device",
-            "pages": [
-              "user-flows/next-rehearsal-music",
-              "user-flows/device-storage"
-            ]
-          },
+          "account/sign-in",
+          "account/settings",
+          "account/delete"
+        ]
+      },
+      {
+        "group": "Find and join a choir",
+        "pages": [
+          "choirs/find",
+          "choirs/join-or-leave"
+        ]
+      },
+      {
+        "group": "Calendar and events",
+        "pages": [
+          "calendar/your-calendar",
+          "calendar/answer-events",
+          "calendar/add-to-your-calendar",
+          "calendar/create-events",
+          "calendar/event-music",
+          "calendar/attendance",
+          "calendar/public-events"
+        ]
+      },
+      {
+        "group": "Music",
+        "pages": [
+          "music/open-a-score",
+          "music/listen",
+          "music/next-rehearsal",
+          "music/device-storage",
           {
             "group": "Mark your score",
             "pages": [
-              "user-flows/mark-a-score",
-              "user-flows/mark-offline",
-              "user-flows/changed-score",
-              "user-flows/share-markings"
+              "music/mark-a-score",
+              "music/mark-offline",
+              "music/changed-score",
+              "music/share-markings"
             ]
-          }
+          },
+          "music/setlists",
+          "music/add-scores",
+          "music/manage-audio",
+          "music/build-setlists",
+          "music/google-drive"
+        ]
+      },
+      {
+        "group": "Talk and share",
+        "pages": [
+          "community/forum",
+          "community/polls",
+          "community/open-discussions",
+          "community/announcements",
+          "community/photos"
+        ]
+      },
+      {
+        "group": "Run your choir",
+        "pages": [
+          "run-your-choir/register-or-claim",
+          "run-your-choir/settings",
+          "run-your-choir/invitations",
+          "run-your-choir/members-and-roles",
+          "run-your-choir/voice-parts-and-groups"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "reference/features",
+          "reference/roles",
+          "reference/limits",
+          "reference/troubleshooting",
+          "reference/labels"
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
     ]
   },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Open Kórar.is",
+      "href": "https://korar.is"
     }
+  },
+  "redirects": [
+    {
+      "source": "/quickstart",
+      "destination": "/get-started/singers"
+    },
+    {
+      "source": "/user-flows/overview",
+      "destination": "/reference/roles"
+    },
+    {
+      "source": "/user-flows/next-rehearsal-music",
+      "destination": "/music/next-rehearsal"
+    },
+    {
+      "source": "/user-flows/device-storage",
+      "destination": "/music/device-storage"
+    },
+    {
+      "source": "/user-flows/mark-a-score",
+      "destination": "/music/mark-a-score"
+    },
+    {
+      "source": "/user-flows/mark-offline",
+      "destination": "/music/mark-offline"
+    },
+    {
+      "source": "/user-flows/changed-score",
+      "destination": "/music/changed-score"
+    },
+    {
+      "source": "/user-flows/share-markings",
+      "destination": "/music/share-markings"
+    }
+  ],
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg",
+    "href": "/"
   }
 }

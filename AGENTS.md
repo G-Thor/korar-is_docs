@@ -1,37 +1,52 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
-> If you can run shell commands, run `mint instructions` before any Mintlify task. It prints current guidance for this CLI version. Check it before:
-> - building automations, CI, or scripts for these docs (Mintlify has built-in automations, Autopilot, and CI checks)
-> - changing who can read the docs, publishing, custom domains, or AI and agent features (MCP, llms.txt, skill.md, assistant)
->
-> If `mint` is not installed or says "Unknown command", run `npx mint@latest instructions`.
-> For broader Mintlify product knowledge, install the Mintlify skill: `npx skills add https://mintlify.com/docs`
+# Kórar.is user guide
 
-# Documentation project instructions
+User-facing documentation for the Kórar.is web app, built on Mintlify. We also use it as our own reference for UX stability and for marketing material, so accuracy comes first.
 
-## About this project
+This repository is public. Never add personal data, copyrighted scores, admin-only information or anything about servers.
 
-- This is a documentation site built on [Mintlify](https://mintlify.com)
-- Pages are MDX files with YAML frontmatter
-- Configuration lives in `docs.json`
-- Use the Mintlify MCP server, `https://mcp.mintlify.com`, to edit content and settings via MCP
-- Use the Mintlify docs MCP server, `https://www.mintlify.com/docs/mcp`, to query information about using Mintlify via MCP
+## Facts
+
+- Every claim must be true of the app's code today. Check the component, the server route and the locale files (`client/src/locales/{is,en}/translation.json`) before you write it. If you can't confirm something, leave it out.
+- `docs/features.md` in the app's repository says what exists. It is a checklist, not a source of wording or limits.
+- Describe the web app only. Leave out planned features, the phone app, the platform admin dashboard and technical internals.
+
+## Page format
+
+Each task page follows this order:
+
+1. Frontmatter: `title` (up to 60 characters), `sidebarTitle` (1 to 4 words), `description` (one sentence, up to 160 characters), `keywords` (include the Icelandic terms).
+2. Three lines:
+   ```
+   **Who:** who can do this.<br />
+   **Starts at:** where in the app.<br />
+   **Ends with:** the result.
+   ```
+3. One `##` section per task, with `<Steps>` when the order matters.
+4. `## Good to know` with rules and limits, as a short list.
+
+Link to related pages where the reader needs them, not in a list at the end.
+
+## Style
+
+- Second person, active voice, one idea per sentence. Simple words. No marketing language, no em dashes, no emoji.
+- Sentence case for titles and headings.
+- Labels from the app: Icelandic in bold first, English in brackets. For example **Næsta æfing** (Next rehearsal). Copy both exactly from the locale files. After the first use on a page, use the Icelandic label alone.
+- Quote a message from the app only when the reader needs to recognise it.
+- Links are root-relative with no extension: `/music/listen`.
+- Don't add screenshots unless asked. They are made separately, with made-up data.
 
 ## Terminology
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
-
-## Style preferences
-
-{/* Add any project-specific style rules below */}
-
-- Use active voice and second person ("you")
-- Keep sentences concise — one idea per sentence
-- Use sentence case for headings
-- Bold for UI elements: Click **Settings**
-- Code formatting for file names, commands, paths, and code references
-
-## Content boundaries
-
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+| Use | For |
+| --- | --- |
+| Kórar.is | the product |
+| admin, moderator, member | the three choir roles |
+| "admins and moderators" | people who manage a choir (never "managers") |
+| voice part | rödd |
+| score | nótur, one piece's PDF |
+| piece | verk |
+| learning track | æfingarskrá |
+| setlist | lagalisti |
+| forum | Spjall, a choir's own threads |
+| open discussions | Umræður, the site-wide threads |
+| public choir, hidden choir | the two visibility settings |
