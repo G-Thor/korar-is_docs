@@ -5,3 +5,7 @@
 # Draft content
 drafts/
 *.draft.mdx
+
+# Notes for people and agents who edit the guide
+AGENTS.md
+README.md

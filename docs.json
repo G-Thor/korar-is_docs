@@ -1,95 +1,260 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Kórar.is",
+  "description": "The user guide for Kórar.is, the choir platform for Iceland.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#C2410C",
+    "light": "#F2773F",
+    "dark": "#9A330A"
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "pages": [
+    "languages": [
       {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      },
-      {
-        "group": "User flows",
-        "pages": [
-          "user-flows/overview",
+        "language": "en",
+        "default": true,
+        "groups": [
           {
-            "group": "Rehearse with music on your device",
+            "group": "Get started",
             "pages": [
-              "user-flows/next-rehearsal-music",
-              "user-flows/device-storage"
+              "index",
+              "get-started/singers",
+              "get-started/choir-admins",
+              "get-started/find-your-way",
+              "get-started/install-and-offline"
             ]
           },
           {
-            "group": "Mark your score",
+            "group": "Your account",
             "pages": [
-              "user-flows/mark-a-score",
-              "user-flows/mark-offline",
-              "user-flows/changed-score",
-              "user-flows/share-markings"
+              "account/sign-in",
+              "account/settings",
+              "account/delete"
+            ]
+          },
+          {
+            "group": "Find and join a choir",
+            "pages": [
+              "choirs/find",
+              "choirs/join-or-leave"
+            ]
+          },
+          {
+            "group": "Calendar and events",
+            "pages": [
+              "calendar/your-calendar",
+              "calendar/answer-events",
+              "calendar/add-to-your-calendar",
+              "calendar/create-events",
+              "calendar/event-music",
+              "calendar/attendance",
+              "calendar/public-events"
+            ]
+          },
+          {
+            "group": "Music",
+            "pages": [
+              "music/open-a-score",
+              "music/listen",
+              "music/next-rehearsal",
+              "music/device-storage",
+              {
+                "group": "Mark your score",
+                "pages": [
+                  "music/mark-a-score",
+                  "music/mark-offline",
+                  "music/changed-score",
+                  "music/share-markings"
+                ]
+              },
+              "music/setlists",
+              "music/add-scores",
+              "music/manage-audio",
+              "music/build-setlists",
+              "music/google-drive"
+            ]
+          },
+          {
+            "group": "Talk and share",
+            "pages": [
+              "community/forum",
+              "community/polls",
+              "community/open-discussions",
+              "community/announcements",
+              "community/photos"
+            ]
+          },
+          {
+            "group": "Run your choir",
+            "pages": [
+              "run-your-choir/register-or-claim",
+              "run-your-choir/settings",
+              "run-your-choir/invitations",
+              "run-your-choir/members-and-roles",
+              "run-your-choir/voice-parts-and-groups"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "reference/features",
+              "reference/roles",
+              "reference/limits",
+              "reference/troubleshooting",
+              "reference/labels"
+            ]
+          }
+        ]
+      },
+      {
+        "language": "is",
+        "navbar": {
+          "primary": {
+            "type": "button",
+            "label": "Opna Kórar.is",
+            "href": "https://korar.is"
+          }
+        },
+        "groups": [
+          {
+            "group": "Fyrstu skrefin",
+            "pages": [
+              "is/index",
+              "is/get-started/singers",
+              "is/get-started/choir-admins",
+              "is/get-started/find-your-way",
+              "is/get-started/install-and-offline"
+            ]
+          },
+          {
+            "group": "Aðgangurinn þinn",
+            "pages": [
+              "is/account/sign-in",
+              "is/account/settings",
+              "is/account/delete"
+            ]
+          },
+          {
+            "group": "Finna kór og ganga í hann",
+            "pages": [
+              "is/choirs/find",
+              "is/choirs/join-or-leave"
+            ]
+          },
+          {
+            "group": "Dagatal og viðburðir",
+            "pages": [
+              "is/calendar/your-calendar",
+              "is/calendar/answer-events",
+              "is/calendar/add-to-your-calendar",
+              "is/calendar/create-events",
+              "is/calendar/event-music",
+              "is/calendar/attendance",
+              "is/calendar/public-events"
+            ]
+          },
+          {
+            "group": "Tónlist",
+            "pages": [
+              "is/music/open-a-score",
+              "is/music/listen",
+              "is/music/next-rehearsal",
+              "is/music/device-storage",
+              {
+                "group": "Merkja í nótur",
+                "pages": [
+                  "is/music/mark-a-score",
+                  "is/music/mark-offline",
+                  "is/music/changed-score",
+                  "is/music/share-markings"
+                ]
+              },
+              "is/music/setlists",
+              "is/music/add-scores",
+              "is/music/manage-audio",
+              "is/music/build-setlists",
+              "is/music/google-drive"
+            ]
+          },
+          {
+            "group": "Spjall og myndir",
+            "pages": [
+              "is/community/forum",
+              "is/community/polls",
+              "is/community/open-discussions",
+              "is/community/announcements",
+              "is/community/photos"
+            ]
+          },
+          {
+            "group": "Umsjón með kórnum",
+            "pages": [
+              "is/run-your-choir/register-or-claim",
+              "is/run-your-choir/settings",
+              "is/run-your-choir/invitations",
+              "is/run-your-choir/members-and-roles",
+              "is/run-your-choir/voice-parts-and-groups"
+            ]
+          },
+          {
+            "group": "Uppflettiefni",
+            "pages": [
+              "is/reference/features",
+              "is/reference/roles",
+              "is/reference/limits",
+              "is/reference/troubleshooting",
+              "is/reference/labels"
             ]
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
     ]
   },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Open Kórar.is",
+      "href": "https://korar.is"
     }
+  },
+  "redirects": [
+    {
+      "source": "/quickstart",
+      "destination": "/get-started/singers"
+    },
+    {
+      "source": "/user-flows/overview",
+      "destination": "/reference/roles"
+    },
+    {
+      "source": "/user-flows/next-rehearsal-music",
+      "destination": "/music/next-rehearsal"
+    },
+    {
+      "source": "/user-flows/device-storage",
+      "destination": "/music/device-storage"
+    },
+    {
+      "source": "/user-flows/mark-a-score",
+      "destination": "/music/mark-a-score"
+    },
+    {
+      "source": "/user-flows/mark-offline",
+      "destination": "/music/mark-offline"
+    },
+    {
+      "source": "/user-flows/changed-score",
+      "destination": "/music/changed-score"
+    },
+    {
+      "source": "/user-flows/share-markings",
+      "destination": "/music/share-markings"
+    }
+  ],
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg",
+    "href": "/"
   }
 }
