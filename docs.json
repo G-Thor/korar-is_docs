@@ -82,7 +82,8 @@
               "community/polls",
               "community/open-discussions",
               "community/announcements",
-              "community/photos"
+              "community/photos",
+              "community/documents"
             ]
           },
           {
@@ -184,7 +185,8 @@
               "is/community/polls",
               "is/community/open-discussions",
               "is/community/announcements",
-              "is/community/photos"
+              "is/community/photos",
+              "is/community/documents"
             ]
           },
           {

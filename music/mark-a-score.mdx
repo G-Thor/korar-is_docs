@@ -1,7 +1,18 @@
 ---
 title: "Mark a score"
 sidebarTitle: "Mark a score"
-description: "Draw private markings on a score, correct them, hide them and delete them."
+description: "Draw private markings and musical signs on a score by finger, mouse or stylus, and correct, hide or delete them."
+keywords:
+  - "merkja"
+  - "merkingar"
+  - "blýantur"
+  - "snertipenni"
+  - "tákn"
+  - "öndunarmerki"
+  - "annotate"
+  - "stylus"
+  - "breath mark"
+  - "dynamics"
 ---
 
 **Who:** any member of the choir.<br />
@@ -12,41 +23,120 @@ description: "Draw private markings on a score, correct them, hide them and dele
 
 <Steps>
   <Step title="Tap the pencil">
-    On a phone or tablet, tap the middle of the page to show the controls. Then tap the pencil, **Merkja** (Mark). The tools appear above the page, and taps no longer turn it.
+    On a phone or tablet, tap the middle of the page to show the controls. Then tap the pencil, **Merkja** (Mark). The tools appear in a small dock that floats over the page, and taps no longer turn it.
   </Step>
   <Step title="Choose a tool">
-    There is a pen in red, blue or graphite, a yellow highlighter and an eraser.
+    There is a pen, **Blýantur** (Pen), a yellow highlighter, **Áherslupenni** (Highlighter), an eraser, **Strokleður** (Eraser), and musical signs, **Tákn** (Signs).
   </Step>
   <Step title="Draw on the page">
-    Each stroke is saved a moment after it is drawn. The toolbar says **Vista…** (Saving…), then **Vistað** (Saved).
+    Each stroke is saved a moment after it is drawn. Beside **Lokið** (Done), at the top, it says **Vista…** (Saving…), then **Vistað** (Saved).
   </Step>
   <Step title="Finish">
-    Select **Lokið** (Done). The markings stay on the page, and taps turn pages again.
+    Select **Lokið**. The markings stay on the page, and taps turn pages again.
   </Step>
 </Steps>
 
 <Columns cols={3}>
   <Frame caption="The tools">
-    <img src="/images/user-flows/mark-a-score/phone-02-toolbar.png" alt="Marking toolbar with pen, highlighter, eraser and three colours" />
+    <img
+      src="/images/user-flows/mark-a-score/phone-02-toolbar.png"
+      alt="Score with a dock of tools: pen, highlighter, eraser, signs, ink, undo and redo"
+    />
   </Frame>
   <Frame caption="Saving">
-    <img src="/images/user-flows/mark-a-score/phone-03-saving.png" alt="A red circle drawn on the alto line, with Vista in the toolbar" />
+    <img
+      src="/images/user-flows/mark-a-score/phone-03-saving.png"
+      alt="A red circle drawn on the alto line, with Vista beside Lokið"
+    />
   </Frame>
-  <Frame caption="Pen and highlighter">
-    <img src="/images/user-flows/mark-a-score/phone-04-pen-and-highlighter.png" alt="A red circle, a blue breath mark and a yellow highlight" />
+  <Frame caption="Pen, sign and highlighter">
+    <img
+      src="/images/user-flows/mark-a-score/phone-04-pen-and-highlighter.png"
+      alt="A red circle, a blue p and a yellow highlight on the alto line"
+    />
   </Frame>
 </Columns>
 
+To move the dock, drag the grip at its left end.
+
+## Choose the colour and line weight
+
+The small piece of paper in the dock, **Blek og þykkt** (Ink and weight), shows the line you are about to draw. Select it to choose:
+
+- **Litur** (Ink): **Rauður** (Red), **Blár** (Blue) or **Grafít** (Graphite). The highlighter is always yellow.
+- **Þykkt** (Line weight): **Fín** (Fine), **Miðlungs** (Medium) or **Breið** (Bold).
+
+## Place a musical sign
+
+<Steps>
+  <Step title="Select Tákn">
+    All the signs open at once:
+
+    - **Styrkur** (Dynamics): _pp_, _p_, _mp_, _mf_, _f_, _ff_, crescendo and diminuendo.
+    - **Öndun og hlé** (Breathing and pauses): breath mark, caesura and fermata.
+    - **Áhersla** (Emphasis): accent and tenuto.
+  </Step>
+  <Step title="Choose a sign">
+    It stays chosen until you choose another one.
+  </Step>
+  <Step title="Press, slide and lift">
+    Press on the page and slide the sign to its place. It is set when you lift. If you use a finger, the sign sits above it so you can see it.
+  </Step>
+</Steps>
+
+For a crescendo or diminuendo, press where it starts and lift where it ends.
+
+Signs have the pen's colour and line weight.
+
+<Columns cols={2}>
+  <Frame caption="Blek og þykkt">
+    <img
+      src="/images/user-flows/mark-a-score/phone-13-ink.png"
+      alt="Three colours and three line weights above the dock"
+    />
+  </Frame>
+
+  <Frame caption="Tákn">
+    <img
+      src="/images/user-flows/mark-a-score/phone-14-signs.png"
+      alt="All thirteen musical signs above the dock, with the breath mark chosen"
+    />
+  </Frame>
+</Columns>
+
+## Use a stylus
+
+A finger draws until the app sees a stylus. After that, only the stylus draws, and fingers scroll and zoom. Your hand can rest on the screen without leaving marks. If the stylus has an eraser end, it erases whichever tool is chosen.
+
+On an Android phone or tablet you don't need to tap the pencil first:
+
+<Steps>
+  <Step title="Touch the page with the stylus while you read">
+    That touch is already your first stroke, with the pen. The tools appear, and fingers go on turning pages.
+  </Step>
+  <Step title="Go on reading">
+    Marking ends by itself 8 seconds after you last touched the page with the stylus, or used the tools.
+  </Step>
+</Steps>
+
+Strokes that start this way always go on your own private markings. It doesn't work while **Mínar merkingar** (My markings) is turned off, or while a [question about a changed score](/music/changed-score) is waiting. On an iPad or a Windows computer, tap the pencil first.
+
 ## Correct a mistake
 
-The eraser removes every stroke it touches, whole. Undo and redo go back and forth through everything drawn or erased since the pencil was tapped.
+The eraser removes every stroke or sign it touches, whole. Undo and redo go back and forth through everything drawn or erased since you started marking.
 
 <Columns cols={2}>
   <Frame caption="Erased">
-    <img src="/images/user-flows/mark-a-score/phone-05-erased.png" alt="The blue breath mark is gone" />
+    <img
+      src="/images/user-flows/mark-a-score/phone-05-erased.png"
+      alt="The blue p is gone"
+    />
   </Frame>
   <Frame caption="Undone">
-    <img src="/images/user-flows/mark-a-score/phone-06-undone.png" alt="The blue breath mark is back" />
+    <img
+      src="/images/user-flows/mark-a-score/phone-06-undone.png"
+      alt="The blue p is back"
+    />
   </Frame>
 </Columns>
 
@@ -67,7 +157,7 @@ Markings sit on the same place of the page at any zoom, and in both the page and
 
 The layers button opens the **Merkingar** (Markings) menu once there is something to show.
 
-- Clear **Mínar merkingar** (My markings) to hide them on this device.
+- Clear **Mínar merkingar** to hide them on this device.
 - Select **Eyða** (Delete) to delete them. The app asks first, because this cannot be undone.
 
 <Columns cols={2}>
@@ -81,11 +171,14 @@ The layers button opens the **Merkingar** (Markings) menu once there is somethin
 
 ## If saving fails
 
-The toolbar says **Tókst ekki að vista** (Couldn't save), with **Reyna aftur** (Try again). The strokes stay on the page.
+A bar over the pages says **Tókst ekki að vista** (Couldn't save), with **Reyna aftur** (Try again). The strokes stay on the page.
 
 <Columns cols={2}>
   <Frame caption="A failed save">
-    <img src="/images/user-flows/mark-a-score/phone-12-save-failed.png" alt="Toolbar with a failed save and Try again" />
+    <img
+      src="/images/user-flows/mark-a-score/phone-12-save-failed.png"
+      alt="Bar over the page with Tókst ekki að vista and Reyna aftur"
+    />
   </Frame>
 </Columns>
 
@@ -94,4 +187,5 @@ The toolbar says **Tókst ekki að vista** (Couldn't save), with **Reyna aftur**
 - You need a connection to delete markings.
 - Nobody else can see private markings, and that includes the choir's admins.
 - A downloaded score has the markings that show on it. See [Find and open a score](/music/open-a-score).
-- A finger draws until the app sees a stylus. After that, only the stylus draws, and fingers scroll and zoom.
+- The device remembers your colour, line weights, last sign and where you put the dock.
+- The notes under a highlighter line stay black, on screen and in a downloaded score.
